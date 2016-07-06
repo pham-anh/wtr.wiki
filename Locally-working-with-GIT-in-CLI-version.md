@@ -13,7 +13,7 @@ Now I will share to you what I know about **Locally working with GIT** by using 
 
  `$ mkdir local_git`
 
-From now on I will call this directory `working directory`
+ From now on I will call this directory `working directory`
 
 3. Change directory to the working directory
 
