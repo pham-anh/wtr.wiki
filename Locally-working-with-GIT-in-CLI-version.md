@@ -39,7 +39,7 @@ From now on I will call this directory `working directory`
  * When the local repository is initialized, you will be switched to that branch: `/c/xampp/htdocs/local_git (master)`
 
 
-2. Create a new file in the working directory
+2. Create a new file in the working directory _(or you can modify, delete some existing files)_
 
  `$ vi work_locally.txt`
 
@@ -63,5 +63,31 @@ From now on I will call this directory `working directory`
   `(use "git reset HEAD <file>..." to unstage)`   
         `new file:   work_locally.txt`    
 
+ _You can use `git add .` to add all new and modified files_
+
+5. Commit changes to the local repo
+
+ `$ git commit -m "first commit to local repo"`
+
+ >`[master (root-commit) 9da90ac] first commit to local repo`   
+ `1 file changed, 1 insertion(+)`   
+ `create mode 100644 work_locally.txt`   
+
+ _About `-m "some_text`" option in the command:_
+  * It is a the option for you to write a commit message
+  * It is a MUST that you write a message when you commit
+  * Using `#issue_number` to link it to an issue (relating to working remotely with git)
+
+6. Check commit log in local repository
+
+ `$ git log`
+
+ >`commit 9da90ac6900f6e0b8fedb443c86c16a74d413a1b`   
+`Author: your_name <your_emai_address>`   
+`Date:   Wed Jul 6 20:16:37 2016 +0700`
+
+ >   `first commit to local repo`
+
+Here you have done a simple cycle to commit code to the local repo.
 
 
