@@ -57,7 +57,7 @@ Now I will share to you what I know about **Locally working with GIT** by using 
 
  `$ vi work_locally.txt`
 
-3. Check the status of your local repository (also called `see untrack files`
+3. Check the status of your local repository (also called `see untrack files`)
 
  `$ git status`
 
@@ -88,7 +88,7 @@ Now I will share to you what I know about **Locally working with GIT** by using 
  `create mode 100644 work_locally.txt`   
 
  _About `-m "some_text`" option in the command:_   
-  * It is a the option for you to write a commit message
+  * It is the option for you to write a commit message
   * It is a MUST that you write a message when you commit
   * Using `#issue_number` to link it to an issue (relating to working remotely with git)
 
@@ -109,7 +109,7 @@ Here you have done a simple cycle to commit code to the local repo.
 * By working with a local repo, you can work even there is no internet to connect to a remote repo  
  _(As with SVN, you cannot commit your changes if there is no internet connection)_
 
-* In actual working, you will need a remote repository to collaborate with your co-worker also.   
+* In actual working, you will need a remote repository to collaborate with your co-workers also.   
  Then you will need to make a connection between your local working branch and a remote branch.  
-So that you can pull changes from the remote branch to yours as well as push your changes to the remote branch.  
+So that you can pull changes from the remote branch to your local working branch as well as push your changes to the remote branch.  
 But because this post is about **Locally working with GIT**, we don't focus into that topic.
