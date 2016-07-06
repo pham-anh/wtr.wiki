@@ -44,12 +44,14 @@ Now I will share to you what I know about **Locally working with GIT** by using 
 1. Firstly, you need to change the working directory into a git repository (also called **initialize a git repo**)
 
  `$ git init`
-> You will see some output like: `Initialized empty Git repository in C:/xampp/htdocs/local_git/.git/`
+> You will see some output like:   
+`Initialized empty Git repository in C:/xampp/htdocs/local_git/.git/`
 
  * Now you have got a local git repository which is ready to control your code's versions in your PC
  * Your local repository has a default `branch` named `master`
  * When the local repository is initialized, you will be switched to that branch: `/c/xampp/htdocs/local_git (master)`
 
+ **From now on, to make things easy to understand, I will work in the default `master` branch**
 
 2. Create a new file in the working directory _(or you can modify, delete some existing files)_
 
@@ -85,7 +87,7 @@ Now I will share to you what I know about **Locally working with GIT** by using 
  `1 file changed, 1 insertion(+)`   
  `create mode 100644 work_locally.txt`   
 
- _About `-m "some_text`" option in the command:_
+ _About `-m "some_text`" option in the command:_   
   * It is a the option for you to write a commit message
   * It is a MUST that you write a message when you commit
   * Using `#issue_number` to link it to an issue (relating to working remotely with git)
@@ -95,11 +97,19 @@ Now I will share to you what I know about **Locally working with GIT** by using 
  `$ git log`
 
  >`commit 9da90ac6900f6e0b8fedb443c86c16a74d413a1b`   
-`Author: your_name <your_emai_address>`   
+`Author: example_user <example@example.com>`   
 `Date:   Wed Jul 6 20:16:37 2016 +0700`
 
  >   `first commit to local repo`
 
 Here you have done a simple cycle to commit code to the local repo.
 
+### Conclusion
 
+* By working with a local repo, you can work even there is no internet to connect to a remote repo  
+ _(As with SVN, you cannot commit your changes if there is no internet connection)_
+
+* In actual working, you will need a remote repository to collaborate with your co-worker also.   
+ Then you will need to make a connection between your local working branch and a remote branch.  
+So that you can pull changes from the remote branch to yours as well as push your changes to the remote branch.  
+But because this post is about **Locally working with GIT**, we don't focus into that topic.
