@@ -19,6 +19,18 @@ Now I will share to you what I know about **Locally working with GIT** by using 
 
  `$ cd local_git/`
 
+4. Initial settings
+
+ `$ git config --global user.name "<example_user>"` //Set your name
+
+ `$ git config --global user.email "<example@example.com>"` //Set your email, remember to use an appropriate email
+
+ _These information will be logged as the author when you make a commit_
+
+ You can check the settings also
+
+ `$ git config --global --list`
+
 ### You will need to remember these things
 
 1. Always read and make sure you understand the output of every command you run
