@@ -1,10 +1,10 @@
-### Example
+### We are facing with...
 
-* We have 2 remote branches: `feature-1-a` and `feature-1-b`
-* We need to merge them together to make `feature-1`
-* But they conflict with each other
+* We have 2 remote branches: `feature-1-a` and `feature-1-b` :smile: 
+* We need to merge them together to make `feature-1` :laughing: 
+* But OMG, they conflict with each other :sob: :angry: :disappointed: (so emotional!!!)
 
-### One way we can try
+### One way we can try...
 
 1. Clone the project to another place (to separate them with the one you are working)
 
@@ -71,6 +71,11 @@ _(Actually, this command is to merge `feature-1-b` into the branch you are on, h
 
 11. Finally, you push the `merge-branch` to an appropriate branch on your **remote branch**
 
-### One thing to keep in mind
+### Some things to keep in mind
+
+* This merge-solving should not be welcomed because you skip `code-review` before a merge
+* This is just what I know
 
 **Instead of using your time to solve a conflict, use it to prevent a potential conflict**
+
+_(Bài viết thể hiện ý kiến chủ quan của tác giả. And this is some kind of time-wasting. Make sure you will not do this when you write every line of your code)_ :dizzy_face:
