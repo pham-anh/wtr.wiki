@@ -33,7 +33,7 @@
 _You should check the log before you merge and after you merge a branch to make sure there are no merging mistakes_
  3. Check out `merge-branch`   
 ```git checkout merge-branch```   
- 4. Merge `feature-1-a` into `merge-branch` 
+ 4. Merge `feature-1-a` into `merge-branch`   
 ```git merge feature-1-a```   
 (Actually, this command is to merge `feature-1-a` into the branch you are on, here it is `merge-branch`)
  5. The conflict should not occur here. If it occur, you should re-check **where did you branch the `merge-branch`?**
@@ -60,7 +60,7 @@ _(Actually, this command is to merge `feature-1-b` into the branch you are on, h
  4. Save the file
 
 9. After you solve all the conflicts, you will need to make a commit to the local repository.   
- _Maybe you can do this by using Git Client Software. But if you want to do by command line, here are some step you need to do (please google for the command line's syntax)_
+ _Maybe you can do this by using Git Client Software. But if you want to do by command line, here are some steps you need to do (please google for the command line's syntax)_
  1. Check the status of your working files in the local branch
  2. Stage the file you need to commit
  3. Commit those files with a commit message
