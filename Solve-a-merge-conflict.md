@@ -70,3 +70,7 @@ _(Actually, this command is to merge `feature-1-b` into the branch you are on, h
  * _It should contain the log you see in `feature-1-b` branch_
 
 11. Finally, you push the `merge-branch` to an appropriate branch on your **remote branch**
+
+### One thing to keep in mind
+
+**Instead of using your time to solve a conflict, use it to prevent a potential conflict**
