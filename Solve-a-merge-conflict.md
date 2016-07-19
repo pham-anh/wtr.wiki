@@ -31,7 +31,7 @@
 ```git log```   
 _You should check the log before you merge and after you merge a branch to make sure there are no merging mistakes_
  3. Check out `merge-branch`   
-```git checkout merge-branch```
+```git checkout merge-branch```   
  4. Merge `feature-1-a` into `merge-branch` 
 ```git merge feature-1-a```   
 (Actually, this command is to merge `feature-1-a` into the branch you are on, here it is `merge-branch`)
@@ -47,7 +47,7 @@ _You should check the log before you merge and after you merge a branch to make 
 _You should check the log before you merge and after you merge a branch to make sure there are no merging mistakes_
  3. Check out `merge-branch`   
 ```git checkout merge-branch```
- 4. Merge `feature-1-b` into `merge-branch` 
+ 4. Merge `feature-1-b` into `merge-branch`   
 ```git merge feature-1-b```   
 _(Actually, this command is to merge `feature-1-b` into the branch you are on, here it is `merge-branch`)_
  5. The conflict will occur here. And you will see some output on the command line, telling you which files contain the conflicts. You need to remember these files.
