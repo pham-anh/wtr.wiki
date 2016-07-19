@@ -1,3 +1,10 @@
+### Some things to keep in mind
+
+* This merge-solving should NOT good because you skip `code-review` before a merge
+* This is just what I know
+
+**Instead of using your time to solve a conflict, use it to prevent a potential conflict**
+
 ### We are facing with...
 
 * We have 2 remote branches: `feature-1-a` and `feature-1-b` :smile: 
@@ -69,13 +76,10 @@ _(Actually, this command is to merge `feature-1-b` into the branch you are on, h
 ```git log```   
  * _It should contain the log you see in `feature-1-b` branch_
 
-11. Finally, you push the `merge-branch` to an appropriate branch on your **remote branch**
+11. Then, you push the `merge-branch` to **an appropriate branch on your remote repository**
 
-### Some things to keep in mind
+12. _**Finally but IMPORTANT: You need to create a pull request/ merge request to review and merge this code to the main branch**_
 
-* This merge-solving should not be welcomed because you skip `code-review` before a merge
-* This is just what I know
-
-**Instead of using your time to solve a conflict, use it to prevent a potential conflict**
+---
 
 _(Bài viết thể hiện ý kiến chủ quan của tác giả. And this is some kind of time-wasting. Make sure you will not do this when you write every line of your code)_ :dizzy_face:
