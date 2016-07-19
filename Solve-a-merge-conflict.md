@@ -8,7 +8,8 @@
 
 1. Clone the project to another place (to separate them with the one you are working)
 
-2. Checkout the remote `feature-1-a` and `feature-1-b` to create 2 local branches, e.g: `feature-1-a` and `feature-1-b`  
+2. Checkout the remote `feature-1-a` and `feature-1-b` to create 2 local branches   
+ e.g: `feature-1-a` and `feature-1-b`  
 
 3. You will need a branch to contain the merged code of these 2 branches.    
  _You need to decide what will be this branch, such as:_
@@ -58,13 +59,13 @@ _(Actually, this command is to merge `feature-1-b` into the branch you are on, h
  3. Decide what you keep and what to remove among the conflicts. **Remember to discuss with your co-worker**
  4. Save the file
 
-9. After you solve all the conflicts, you will need to make a commit to the local repository.
- _Maybe you can do this by using Git Client Software. But if you want to do by command line, here are some step you need to do (please google for the command line's syntax)
+9. After you solve all the conflicts, you will need to make a commit to the local repository.   
+ _Maybe you can do this by using Git Client Software. But if you want to do by command line, here are some step you need to do (please google for the command line's syntax)_
  1. Check the status of your working files in the local branch
  2. Stage the file you need to commit
  3. Commit those files with a commit message
 
-10. Now the conflict-solving is completed. You need to check the log of the `merge-branch` to make sure everything is going well
+10. Now the conflict-solving is completed. You need to check the log of the `merge-branch` to make sure everything is going well   
 ```git log```   
  * _It should contain the log you see in `feature-1-b` branch_
 
