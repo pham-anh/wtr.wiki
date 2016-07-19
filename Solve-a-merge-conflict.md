@@ -13,7 +13,7 @@
 3. You will need a branch to contain the merged code of these 2 branches.    
  _You need to decide what will be this branch, such as:_
  * _What name is it?_
- * _Where is it branched from_
+ * _Where is it branched from?_
  * _Whatever..._   
  Here I call this branch `merge-branch`
 
