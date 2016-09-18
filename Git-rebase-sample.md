@@ -26,13 +26,32 @@
 > Applying: commitA   
 > Applying: commitB
 
- * Then the commit will look like this:
+ * Then the commit history will look like this:
 
 
 ```php
                                      /--- commitA --- commitB   `feature-A `
                                     /
             /--- commit1--- commit2   `feature-1`
+           /
+*----*----*   `develop`                   
+```
+
+#### Case 2: On `feature-1`, rebase `feature-A`
+
+`$ git checkout feature-1`    
+`$ git rebase feature-A`
+> First, rewinding head to replay your work on top of it...    
+> Applying: commit1   
+> Applying: commit2 
+
+ * Then the commit history will look like this:
+
+
+```php
+                                     /--- commit1 --- commit2   `feature-1 `
+                                    /
+            /--- commitA--- commitB   `feature-A`
            /
 *----*----*   `develop`                   
 ```
