@@ -112,4 +112,4 @@ Here you have done a simple cycle to commit code to the local repo.
 * In actual working, you will need a remote repository to collaborate with your co-workers also.   
  Then you will need to make a connection between your local working branch and a remote branch.  
 So that you can pull changes from the remote branch to your local working branch as well as push your changes to the remote branch.  
-But because this post is about **Locally working with GIT**, we don't focus into that topic.
+But because this post is about **Locally working with GIT**, we don't focus on that topic.
