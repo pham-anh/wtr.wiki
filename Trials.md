@@ -1,1 +1,3 @@
-1. [Use Guzzle](Use Guzzle)
+1. [Controller with Guzzle 01](Controller with Guzzle 01)
+1. [Controller with Guzzle 02](Controller with Guzzle 02)
+1. [Controller with Guzzle 03](Controller with Guzzle 03)
