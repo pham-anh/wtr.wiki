@@ -48,7 +48,7 @@ return array(
 
 Simple auth stores users'data in db, group + role + right in `simpleauth.php`
 
-##### Create db table
+##### Create tables in database
 
 * Config db information
 * Run `php oil refine migrate --packages=auth`
@@ -102,3 +102,16 @@ return array (
 _(can change the prefix `users` by the setting `table_name` in `simpleauth.php`)_
 
 * Migration table's record
+
+type | name | migration
+---  |--- |----
+package|auth|001_auth_create_usertables
+package|auth|002_auth_create_grouptables
+package|auth|003_auth_create_roletables
+package|auth|004_auth_create_permissiontables
+package|auth|005_auth_create_authdefaults
+package|auth|006_auth_add_authactions
+package|auth|007_auth_add_permissionsfilter
+package|auth|008_auth_create_providers
+package|auth|009_auth_create_oauth2tables
+package|auth|010_auth_fix_jointables
