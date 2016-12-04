@@ -44,7 +44,7 @@ return array(
 `cp fuel/packages/auth/config/simpleauth.php fuel/app/config/simpleauth.php`
 
 * Change to copied file
- * If there is nothing to changes, we don't need to copy this file in to the app's config
+ * If there is nothing to changes, we don't need to copy this file into the app's config
 
 Simple auth stores users'data in db, group + role + right in `simpleauth.php`
 
