@@ -14,7 +14,7 @@
 
 ### To enable to use auth
 
-##### Enable auth loading in `fuel/app/config/env/config.php`
+#### Enable auth loading in `fuel/app/config/env/config.php`
 ```php
 <?php
 'always_load' => array(
@@ -24,7 +24,7 @@
 ),
 ```
 
-##### Config what auth package to use, e.g. `simple auth`
+#### Config what auth package to use, e.g. `simple auth`
 
 * File to make settings: `fuel/packages/auth/config/auth.php`     
 `cp fuel/packages/auth/config/auth.php fuel/app/config/auth.php`
@@ -48,7 +48,7 @@ return array(
 
 Simple auth stores users'data in db, group + role + right in `simpleauth.php`
 
-##### Create tables in database
+#### Create tables in database
 
 * Config db information
 * Run `php oil refine migrate --packages=auth`
