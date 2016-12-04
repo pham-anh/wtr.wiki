@@ -1,14 +1,19 @@
+### Preparation
+
+* Auth package configuration (e.g. simpleauth)
+* App's migration files
+
 ### Command
 
 ```shell
-php oil refine migrate --all
+php oil refine migrate -all
 ```
 ### The result after running
 
 * Command output
 
 ```shell
-# php oil refine migrate --all
+# php oil refine migrate -all
 Performed migrations for app:default:
 001_create_accounts
 002_create_payment_orders
