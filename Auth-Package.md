@@ -115,3 +115,5 @@ package|auth|007_auth_add_permissionsfilter
 package|auth|008_auth_create_providers
 package|auth|009_auth_create_oauth2tables
 package|auth|010_auth_fix_jointables
+
+#### Enable Login, Group, Acl Drivers
