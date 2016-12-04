@@ -1,2 +1,3 @@
 1. [Git](git)
-2. [FuelPHP](fuelphp)
+1. [FuelPHP](fuelphp)
+1. [Auth Package](Auth Package)
