@@ -1,4 +1,6 @@
-# Some common ports
+# Some common ports & services
+
+## Ports
 
 |Port| Protocal | Service|
 |---|---|---|
@@ -9,3 +11,13 @@
 |67|BOOTP|dns masq, dhcpd|
 |80|HTTP|Apache|
 |443|HTTPS|Apache|
+
+## Services
+
+1. Apache
+1. MySQL
+1. Zenoss
+1. MONO
+1. CUPS
+1. POSTFIX
+1. Sendmail
