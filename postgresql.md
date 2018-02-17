@@ -13,8 +13,22 @@
 ## Create a database
 
 ## Create tables
+```sql
+CREATE TABLE Students
+(StudentId INT, StudentName VARCHAR(10));
+```
 
 ## Populate data in table
+```sql
+INSERT INTO Students (StudentId, StudentName)
+SELECT 1,'John'
+UNION ALL
+SELECT 2,'Matt'
+UNION ALL
+SELECT 3,'James'
+UNION ALL
+SELECT 4,'Andy';
+```
 
 ## Restore database
 
