@@ -87,3 +87,12 @@ RIGHT JOIN Students st ON st.StudentID = sc.StudentID
 RIGHT JOIN Classes cl ON cl.ClassID = sc.ClassID
 WHERE sc.StudentID IS NULL;
 ```
+
+### cross join (Cartesian join)
+Return the combination of rows in `table 1` with each row in `table 2`
+
+```sql
+select st.StudentName, sc.ClassName
+from StudentClass sc
+CROSS JOIN Students st;
+```
