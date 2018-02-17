@@ -7,3 +7,13 @@
 
 
 # Installation and Configuration
+
+# Creating and accessing database
+
+## Create a database
+
+## Create tables
+
+## Populate data in table
+
+## Restore database
