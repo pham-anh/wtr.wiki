@@ -96,3 +96,14 @@ select st.StudentName, sc.ClassName
 from StudentClass sc
 CROSS JOIN Students st;
 ```
+
+### full outer join
+
+(= left join + right join)
+
+```sql
+select st.StudentName, cl.ClassName
+from Students st
+full join StudentClass sc ON st.StudentID = sc.StudentID
+full join Classes cl ON cl.ClassID = sc.ClassID
+```
