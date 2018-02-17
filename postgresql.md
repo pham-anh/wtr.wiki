@@ -46,15 +46,44 @@ set first_name='xxx'
 where first_name='yyy';
 ```
 
-# insert
+## insert
 
 ```sql
 inset into Actor (first_name, last_name)
 values ('eee', 'fff');
 ```
 
-# delete
+## delete
 
 ```sql
 delete from Actor where fisrt_name='xxx';
+```
+
+## join
+
+### inner join
+```sql
+select st.StudentName, sc.ClassName
+from StudentClass sc
+INNER JOIN Students st ON st.StudentID = sc.StudentID
+INNER JOIN Classes cl ON cl.ClassID = sc.ClassID
+```
+
+### left outer join
+
+```sql
+select st.StudentName, sc.ClassName
+from StudentClass sc
+LEFT JOIN Students st ON st.StudentID = sc.StudentID
+LEFT JOIN Classes cl ON cl.ClassID = sc.ClassID
+WHERE cl.ClassName IS NULL;
+```
+
+### right outer join
+```sql
+select st.StudentName, sc.ClassName
+from StudentClass sc
+RIGHT JOIN Students st ON st.StudentID = sc.StudentID
+RIGHT JOIN Classes cl ON cl.ClassID = sc.ClassID
+WHERE sc.StudentID IS NULL;
 ```
