@@ -22,3 +22,14 @@ parse_git_branch() {
 export PS1="\u@\h \[\033[32m\]\w\[\033[33m\]\$(parse_git_branch)\[\033[00m\] $ "
 ```
 
+### See ID of a user
+
+```shell
+id -u apache
+```
+
+### Add users to a group
+
+```
+usermod -a -G group username
+```
