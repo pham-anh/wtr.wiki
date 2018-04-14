@@ -8,7 +8,7 @@ The following error keeps appearing
 
 ```
 Not Found
-The requested URL /worktime/user/ was not found on this server.
+The requested URL /xxx/controller/action was not found on this server.
 ```
 
 ### It is because the setting of httpd
