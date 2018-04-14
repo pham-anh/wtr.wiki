@@ -2,13 +2,13 @@
 
 ### Create db
 
-```
+```shell
 mysql> create database pac default character set utf8 default collate utf8_bin;
 ```
 
 ### Create user and grant privileges
 
-```
+```shell
 mysql> GRANT ALL PRIVILEGES ON pac.* to pacuser@'%' IDENTIFIED BY 'pacuser'; # all access from any host
 mysql> GRANT ALL PRIVILEGES ON pac.* to pacuser@'localhost' IDENTIFIED BY 'pacuser'; # and also the localhost
 ```
