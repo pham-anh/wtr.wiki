@@ -31,5 +31,10 @@ id -u apache
 ### Add users to a group
 
 ```
-usermod -a -G group username
+usermod -a -G <group> <username>
 ```
+
+### See group of user
+
+```
+groups <username>
