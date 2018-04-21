@@ -1,5 +1,11 @@
 [[_TOC_]]
 
+# Get started (installation)
+1. Install the Google Cloud SDK
+2. install the `kubectl` command-line tool 
+
+https://cloud.google.com/kubernetes-engine/docs/quickstart
+
 # Log into gcloud from local shell
 
 ```shell
