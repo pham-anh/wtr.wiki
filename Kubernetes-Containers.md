@@ -23,6 +23,7 @@ kubeconfig entry generated for cluster-pqa.
 ```
 
 * List pods
+```
 anhpham89@inspired-micron-198514:~$ kubectl get nodes
 NAME                                         STATUS    ROLES     AGE       VERSION
 gke-cluster-pqa-default-pool-a6a4d6cd-7dpp   Ready     <none>    32m       v1.8.8-gke.0
