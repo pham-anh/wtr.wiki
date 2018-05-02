@@ -13,6 +13,7 @@ ln -sf /path/to/file /path/to/symlink
 ```
 
 * Delete
+
 Treat the symlink as a file
 ```
 rm /path/to/symlink
