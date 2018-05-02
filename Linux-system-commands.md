@@ -12,6 +12,12 @@ ln -s /path/to/file /path/to/symlink
 ln -sf /path/to/file /path/to/symlink
 ```
 
+* Delete
+Treat the symlink as a file
+```
+rm /path/to/symlink
+```
+
 ### Show current location and git branch
 
 Add into `~/.bash_profile`
