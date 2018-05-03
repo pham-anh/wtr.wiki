@@ -2,8 +2,21 @@
 
 ## See server info
 
-```
+```shell
 hostnamectl
+
+#anhpham89@testing ~ $ hostnamectl
+#   Static hostname: testing
+#         Icon name: computer-vm
+#           Chassis: vm
+#        Machine ID: 844cfea502c81101d18072e98abe915b
+#           Boot ID: ace7eb02b53d4488bb96038ff139ed4d
+#    Virtualization: kvm
+#  Operating System: Red Hat Enterprise Linux Server 7.5 (Maipo)
+#       CPE OS Name: cpe:/o:redhat:enterprise_linux:7.5:GA:server
+#            Kernel: Linux 3.10.0-862.el7.x86_64
+#      Architecture: x86-64
+
 ```
 
 ### Symlink
