@@ -21,7 +21,7 @@ hostnamectl
 
 ## List all (subscribed) repos
 
-```
+```shell
 anhpham89@testing ~ $ yum repolist all
 #Repo rhui-rhel-7-server-rhui-extras-rpms forced skip_if_unavailable=True due to: /etc/pki/rhui/ca.crt
 #Repo rhui-rhel-7-server-rhui-extras-rpms forced skip_if_unavailable=True due to: /etc/pki/rhui/product/content.crt
