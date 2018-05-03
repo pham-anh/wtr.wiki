@@ -1,4 +1,4 @@
-1. [Git rebase sample]Git_rebase-sample)
+1. [Git rebase sample](Git_rebase-sample)
 1. [Locally working with GIT in CLI version](Git_Locally-working-with-GIT-in-CLI-version)
 1. [Solve a merge conflict](Git_Solve-a-merge-conflict)
 
