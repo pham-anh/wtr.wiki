@@ -1,7 +1,8 @@
 A command to show information about the Linux system
 
 ```shell
-uname # Linux
+anhpham89@testing ~ $ uname
+#Linux
 ```
 
 ## Options
