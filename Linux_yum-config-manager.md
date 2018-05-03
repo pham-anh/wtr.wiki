@@ -146,3 +146,7 @@ anhpham89@testing ~ $ sudo yum-config-manager --disable docker-ce-edge
 #    basearch
 # username =
 ```
+
+# Refs
+
+Sample commands copied from https://docs.docker.com/install/linux/docker-ce/centos
