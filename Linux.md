@@ -6,4 +6,5 @@
 1. [Linux_Package management tools and repositories](Linux_Package-management-tools-and-repositories)
 1. [Linux_uname command](Linux_uname-command)
 1. [Linux_yum](Linux_yum)
+1. [Linux_yum-config-manager](Linux_yum-config-manager)
 1. []()
