@@ -7,7 +7,8 @@ This command is to add, enable, disable repositories
 * Add a repo
 
 ```shell
-anhpham89@testing ~ $ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+anhpham89@testing ~ $ sudo yum-config-manager --add-repo \
+https://download.docker.com/linux/centos/docker-ce.repo
 # adding repo from: https://download.docker.com/linux/centos/docker-ce.repo
 # grabbing file https://download.docker.com/linux/centos/docker-ce.repo to /etc/yum.repos.d/docker-ce.rep
 # repo saved to /etc/yum.repos.d/docker-ce.repo
