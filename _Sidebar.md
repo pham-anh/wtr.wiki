@@ -1,3 +1,6 @@
 1. [Git](git)
 1. [FuelPHP](fuelphp)
 1. [Automation Testing](AutoTest_Unit-Testing)
+1. [DB - MySQL](DB_MySQL_MariaDB)
+1. [DB - posgresql](DB_postgresql)
+1. [Kubernetes](k8s)
