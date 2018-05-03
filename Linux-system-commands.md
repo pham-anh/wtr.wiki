@@ -1,5 +1,11 @@
 [[_TOC_]]
 
+## See server info
+
+```
+hostnamectl
+```
+
 ### Symlink
 
 * Create
